@@ -48,3 +48,4 @@
 | 2026-11-30 | TopologicalBuildOrder | MedianOfTwoSortedArrays |
 | 2026-12-01 | KmpAndRabinKarp | NQueensBitmask |
 | 2026-12-02 | MonotonicDequeAndStack | TarjanSCC |
+| 2026-12-03 | LRUCacheLinkedList | KnapsackAndCoinChange |
