@@ -54,3 +54,4 @@
 | 2026-12-07 | ConsistentHashRing | TokenBucketRateLimiter |
 | 2026-12-08 | DijkstraShortestPath | LFUCache |
 | 2026-12-09 | WordSearchTrie | LazySegmentTree |
+| 2026-12-10 | KruskalMST | EditDistanceAndLCS |
