@@ -59,3 +59,4 @@
 | 2026-12-12 | KmpAndRabinKarp | NQueensBitmask |
 | 2026-12-13 | MonotonicDequeAndStack | TarjanSCC |
 | 2026-12-14 | LRUCacheLinkedList | KnapsackAndCoinChange |
+| 2026-12-15 | LowestCommonAncestorBinaryLifting | InversionCountFenwick |
