@@ -60,3 +60,4 @@
 | 2026-12-13 | MonotonicDequeAndStack | TarjanSCC |
 | 2026-12-14 | LRUCacheLinkedList | KnapsackAndCoinChange |
 | 2026-12-15 | LowestCommonAncestorBinaryLifting | InversionCountFenwick |
+| 2026-12-16 | DinicMaxFlow | TrappingRainWater2D |
