@@ -62,3 +62,4 @@
 | 2026-12-15 | LowestCommonAncestorBinaryLifting | InversionCountFenwick |
 | 2026-12-16 | DinicMaxFlow | TrappingRainWater2D |
 | 2026-12-17 | ConsistentHashRing | TokenBucketRateLimiter |
+| 2026-12-18 | DijkstraShortestPath | LFUCache |
