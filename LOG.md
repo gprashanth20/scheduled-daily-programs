@@ -63,3 +63,4 @@
 | 2026-12-16 | DinicMaxFlow | TrappingRainWater2D |
 | 2026-12-17 | ConsistentHashRing | TokenBucketRateLimiter |
 | 2026-12-18 | DijkstraShortestPath | LFUCache |
+| 2026-12-19 | WordSearchTrie | LazySegmentTree |
