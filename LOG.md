@@ -65,3 +65,4 @@
 | 2026-12-18 | DijkstraShortestPath | LFUCache |
 | 2026-12-19 | WordSearchTrie | LazySegmentTree |
 | 2026-12-20 | KruskalMST | EditDistanceAndLCS |
+| 2026-12-22 | TopologicalBuildOrder | MedianOfTwoSortedArrays |
