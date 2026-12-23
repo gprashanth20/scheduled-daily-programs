@@ -67,3 +67,4 @@
 | 2026-12-20 | KruskalMST | EditDistanceAndLCS |
 | 2026-12-22 | TopologicalBuildOrder | MedianOfTwoSortedArrays |
 | 2026-12-23 | KmpAndRabinKarp | NQueensBitmask |
+| 2026-12-24 | MonotonicDequeAndStack | TarjanSCC |
