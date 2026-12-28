@@ -71,3 +71,4 @@
 | 2026-12-25 | LRUCacheLinkedList | KnapsackAndCoinChange |
 | 2026-12-26 | LowestCommonAncestorBinaryLifting | InversionCountFenwick |
 | 2026-12-27 | DinicMaxFlow | TrappingRainWater2D |
+| 2026-12-29 | ConsistentHashRing | TokenBucketRateLimiter |
