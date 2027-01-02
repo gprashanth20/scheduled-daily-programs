@@ -76,3 +76,4 @@
 | 2026-12-31 | WordSearchTrie | LazySegmentTree |
 | 2027-01-01 | KruskalMST | EditDistanceAndLCS |
 | 2027-01-02 | TopologicalBuildOrder | MedianOfTwoSortedArrays |
+| 2027-01-03 | KmpAndRabinKarp | NQueensBitmask |
